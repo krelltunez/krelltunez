@@ -18,7 +18,7 @@ More in the [GLANCE suite](https://github.com/krelltunez?tab=repositories), all 
 
 ## Free, hosted apps
 
-**[dayglance.app](https://dayglance.app) · [lifeglance.app](https://lifeglance.app) · [lastglance.app](https://lastglance.app)**
+**[dayglance.app](https://dayglance.app) · [lastglance.app](https://lastglance.app) · [lifeglance.app](https://lifeglance.app) · [thingglance.app](https://thingglance.app)**
 
 ## Support my work
 
