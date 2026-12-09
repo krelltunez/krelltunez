@@ -8,7 +8,7 @@ I'm an indie developer focused on building local-first, privacy-respecting tools
 
 **[lastGLANCE](https://github.com/krelltunez/lastGLANCE)**: a tracker for when you last did things or when you were last in touch with someone. PWA, Android, iOS, self-hostable.
 
-**[thingGLANCE](https://gitghub.com/krelltunez/thingGLANCE)**: a tracker for the dates attached to the things you own. PWA, Android, iOS, macOS, self-hostable.
+**[thingGLANCE](https://github.com/krelltunez/thingGLANCE)**: a tracker for the dates attached to the things you own. PWA, Android, iOS, macOS, self-hostable.
 
 **[lifeGLANCE](https://github.com/krelltunez/lifeGLANCE)**: a zoomable personal timeline for life milestones, past, present and future. PWA, Android, iOS, self-hostable.
 
